@@ -1,0 +1,24 @@
+return {
+    ['snus_lyft'] = {
+        label = 'LYFT Snus',
+        weight = 500,
+        stack = false,
+        close = true,
+        description = 'Zbývá: 20 žuváků',
+        consume = 0,
+        client = {
+            export = 'forge-lift.useSnus'
+        }
+    },
+    ['snus_general'] = {
+        label = 'General Snus',
+        weight = 500,
+        stack = false,
+        close = true,
+        description = 'Zbývá: 20 žuváků',
+        consume = 0,
+        client = {
+            export = 'forge-lift.useSnus'
+        }
+    }
+}
